@@ -33,6 +33,7 @@ else:
     base_url = "http://localhost:8000"
 
 urlpatterns = [
+    path('', views.api_root, name='api_root'),
     path('admin/', admin.site.urls),
     path('api/', views.api_root, name='api-root'),
     path('api/', include(router.urls)),
